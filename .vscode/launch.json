@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+      {
+          "name": "Run Calculator",
+          "type": "cppdbg",
+          "request": "launch",
+          "program": "${workspaceFolder}/calculator",
+          "args": [],
+          "stopAtEntry": false,
+          "cwd": "${workspaceFolder}",
+          "environment": [],
+          "externalConsole": false,
+          "MIMode": "lldb"
+      }
+  ]
+}
